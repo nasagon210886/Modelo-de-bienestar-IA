@@ -1,0 +1,77 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos generados
+*.log
+*.pot
+*.mo
+*.pkl
+*.joblib
+dataset.csv
+*.csv
+
+# Directorios de pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+.streamlit/secrets.toml
+
+# Archivos temporales
+*.tmp
+temp/
+.temp/
+
+# Configuración local
+local_config.py
+config.local.json
